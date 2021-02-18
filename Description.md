@@ -1,4 +1,5 @@
 # Welcome to the Project3_Group7 wiki!
+### Group 7  Parsia Fatoorechi, Helen Haile, Arthur Handy
 
 ## Design Document
 
